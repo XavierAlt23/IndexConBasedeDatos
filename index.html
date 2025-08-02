@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="public/lib/bootstrap-5.3.7-dist/css/bootstrap.min.css"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="mt-5">Sistema CRUD Completo</h1>
+
+      <!-- Conexión a la base de datos -->
+      <div class="mt-4">
+        <h3>Conexión</h3>
+        <a href="conexion/db.php" class="btn btn-primary">Conectar a la base de datos</a>
+      </div>
+
+      <!-- CRUD Usuarios -->
+      <div class="mt-4">
+        <h3>Gestión de Usuarios</h3>
+        <div class="btn-group" role="group">
+          <a href="app/usuarios/crear.php" class="btn btn-success">Crear Usuario</a>
+          <a href="app/usuarios/listar.php" class="btn btn-info">Listar Usuarios</a>
+        </div>
+      </div>
+
+      <!-- CRUD Ciudades -->
+      <div class="mt-4">
+        <h3>Gestión de Ciudades</h3>
+        <div class="btn-group" role="group">
+          <a href="app/ciudades/crear.php" class="btn btn-success">Crear Ciudad</a>
+          <a href="app/ciudades/listar.php" class="btn btn-info">Listar Ciudades</a>
+        </div>
+      </div>
+
+      <!-- CRUD Productos -->
+      <div class="mt-4">
+        <h3>Gestión de Productos</h3>
+        <div class="btn-group" role="group">
+          <a href="app/productos/crear.php" class="btn btn-success">Crear Producto</a>
+          <a href="app/productos/listar.php" class="btn btn-info">Listar Productos</a>
+        </div>
+      </div>
+
+      <!-- CRUD Hobbies -->
+      <div class="mt-4">
+        <h3>Gestión de Hobbies</h3>
+        <div class="btn-group" role="group">
+          <a href="app/hobbies/crear.php" class="btn btn-success">Crear Hobbie</a>
+          <a href="app/hobbies/listar.php" class="btn btn-info">Listar Hobbies</a>
+        </div>
+      </div>
+
+      <!-- CRUD Envíos -->
+      <div class="mt-4">
+        <h3>Gestión de Envíos</h3>
+        <div class="btn-group" role="group">
+          <a href="app/envios/crear.php" class="btn btn-success">Crear Envío</a>
+          <a href="app/envios/listar.php" class="btn btn-info">Listar Envíos</a>
+        </div>
+      </div>
+
+
+    <script src="./public/lib/bootstrap-5.3.7-dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
